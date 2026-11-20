@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">LostAndFoundCollege</string>
+    <string name="app_name">Бюро находок</string>
+    <string name="title_lost_and_found">Бюро находок</string>
+    <string name="btn_add_announcement">Добавить объявление</string>
 </resources>
