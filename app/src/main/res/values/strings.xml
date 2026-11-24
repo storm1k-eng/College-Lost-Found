@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">LostAndFoundCollege</string>
+    <string name="app_name">Бюро находок</string>
+
+    <string name="list_title">Объявления</string>
+    <string name="btn_add">+ Добавить объявление</string>
+    <string name="type_lost">Потеряно</string>
+    <string name="type_found">Найдено</string>
+
+    <string name="form_title">Новое объявление</string>
+    <string name="question_type">Что вы хотите сделать?</string>
+    <string name="hint_title">Например: Зонт</string>
+    <string name="hint_place">Например: Гардероб</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="error_title">Введите название</string>
+    <string name="error_place">Укажите место</string>
 </resources>
