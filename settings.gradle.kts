@@ -1,5 +1,7 @@
 pluginManagement {
     repositories {
+        maven { url = uri("https://aliyun.com") }
+        maven { url = uri("https://aliyun.com") }
         google {
             content {
                 includeGroupByRegex("com\\.android.*")
@@ -14,6 +16,8 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        maven { url = uri("https://aliyun.com") }
+        maven { url = uri("https://aliyun.com") }
         google()
         mavenCentral()
     }
@@ -21,4 +25,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "LostAndFoundCollege"
 include(":app")
- 
