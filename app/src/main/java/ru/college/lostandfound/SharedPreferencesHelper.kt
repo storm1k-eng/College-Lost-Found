@@ -29,4 +29,15 @@ object SharedPreferencesHelper {
         val type = object : TypeToken<MutableList<Announcement>>() {}.type
         return gson.fromJson(json, type)
     }
+
+    fun updateAnnouncementStatus(context: Context, id: String) {
+        val list = loadAnnouncements(context)
+        for (item in list) {
+            if (item.id == id) {
+                item.isReturned = true
+                break
+            }
+        }
+        saveAnnouncements(context, list)
+    }
 }
