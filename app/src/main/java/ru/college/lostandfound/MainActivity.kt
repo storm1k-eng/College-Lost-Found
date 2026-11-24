@@ -18,7 +18,7 @@ class MainActivity : AppCompatActivity() {
         listView = findViewById(R.id.listView)
 
         btnAdd.setOnClickListener {
-            val intent = Intent(this, AddItemActivitiy::class.java)
+            val intent = Intent(this, AddItemActivity::class.java)
             startActivity(intent)
         }
     }
