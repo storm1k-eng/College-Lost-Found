@@ -13,7 +13,7 @@
         android:theme="@style/Theme.LostAndFoundCollege"
         tools:targetApi="31">
         <activity
-            android:name=".AddItemActivitiy"
+            android:name=".AddItemActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
