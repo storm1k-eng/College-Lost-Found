@@ -3,6 +3,8 @@ package ru.college.lostandfound
 import android.content.Context
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
+import ru.college.lostandfound.Announcement
+import ru.college.lostandfound.MockData
 
 object SharedPreferencesHelper {
     private const val PREFS_NAME = "lost_and_found_prefs"
@@ -30,7 +32,7 @@ object SharedPreferencesHelper {
         return gson.fromJson(json, type)
     }
 
-    fun updateAnnouncementStatus(context: Context, id: String) {
+    fun updateAnnouncementStatusById(context: Context, id: String) {
         val list = loadAnnouncements(context)
         for (item in list) {
             if (item.id == id) {
