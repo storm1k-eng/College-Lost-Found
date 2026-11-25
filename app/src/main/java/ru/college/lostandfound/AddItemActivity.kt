@@ -8,7 +8,6 @@ import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.textfield.TextInputEditText
 
 class AddItemActivity : AppCompatActivity() {
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_add_item)
@@ -30,14 +29,12 @@ class AddItemActivity : AppCompatActivity() {
                 etTitle.error = "Введите название"
                 return@setOnClickListener
             }
-
             if (place.isEmpty()) {
                 etPlace.error = "Укажите место"
                 return@setOnClickListener
             }
 
             val type = if (radioLost.isChecked) "Потеряно" else "Найдено"
-
             val newAnnouncement = Announcement(type = type, title = title, place = place)
 
             val resultIntent = Intent()
